@@ -1,0 +1,12 @@
+sku,name,price,updated,email,stock
+A-1001,Acme Widget,1299.00,2024-03-01,sales@acme.com,7
+A-1002,Acme Gadget,89.99,2024-03-02,orders@acme.com,3
+A-1003,acme Bolt,45.50,2024-03-05,support@acme.com,
+A-1004,Acme Spring,1299.50,2024-03-01,info@acme.com,12
+A-1005,Acme Nut,12.50,2024-03-07,warehouse@acme.com,
+A-1006,Acme Washer,78.00,2024-03-08,,0
+A-1007,ACME PLATE,5.25,2024-03-10,plate@acme.com,44
+A-1008,Acme Screw,,2024-03-11,screw@acme.com,15
+A-1009,Acme Handle,61.00,2024-03-12,handle@acme.com,9
+A-1011,Acme Rope,120.00,2024-03-14,rope@acme.com,1
+A-1012,Acme Tape,7.99,2024-03-15,tape@acme.com,8

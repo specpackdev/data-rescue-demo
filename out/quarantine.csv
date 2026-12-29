@@ -1,0 +1,3 @@
+raw_row,reason
+"{'sku': '', 'name': 'Acme Mystery Box', 'price': '20.00', 'updated': '2024-03-09', 'email': 'unknown@acme.com', 'stock': '2'}",no SKU - cannot be keyed
+"{'sku': 'A-1010', 'name': 'Acme Cap', 'price': '33', 'updated': '2024-13-40', 'email': 'cap@acme.com', 'stock': '5'}",impossible date '2024-13-40'
