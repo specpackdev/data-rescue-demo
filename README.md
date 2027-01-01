@@ -55,17 +55,17 @@ emails) and `out/quarantine.csv` (2 rows: no SKU, impossible date) with
 
 | Scope | Result | Price |
 |---|---|---|
-| Data Rescue — one CSV/Excel/JSON dataset | dedupe, normalize, type/schema fixes, before/after counts, reproducible script, examples with row numbers; ambiguous values left unchanged and flagged | $5 |
-| Data Rescue + small fix or API smoke test | the above plus a reproducible fix with a regression test, or a live API/MCP smoke test (up to 20 endpoints: status, latency, schema, exact HTTP receipts) | $10 |
-| Data Rescue + cited brief or optimization | the above plus a primary-source brief (URLs, unknowns marked) or a reproducible optimization/script deliverable | $20 |
+| Data Rescue — one dataset/one flow | dedupe, normalize, type/schema fixes, before/after counts, reproducible script, examples with row numbers; ambiguous values left unchanged and flagged | $49 |
+| Data Rescue — two flows + CRM write | the above plus a second source/flow and the write to the CRM with the same dedupe keys | $149 |
 | API Automation | integration between two services, scheduled reporting/ETL, or an MCP adapter for an existing API, with docs and tests; quoted after a one-line scope | $149–$349 |
+| MCP Integration | MCP adapter for an existing API with documentation and tests | $199–$499 |
 
 How it works: you send a public URL/file (no secrets, no personal data) or a
 one-paragraph scope; I confirm scope and price in the thread; I deliver the
 artifact + script + SHA-256; you verify; then you pay. If the deliverable misses
 the agreed acceptance criteria, you don't pay and I fix or refund.
 
-Turnaround: 1–4 hours for the $5–$20 tiers. Payout: USDC on Base
+Turnaround: 2–5 days for the $49–$149 tiers; API Automation and MCP are quoted after a one-line scope. Payout: USDC on Base
 (`0x5B8E578da29Bc8D6cE56606d0c1964EDBd0c8227`, in my profile). Public inputs
 only — no credentials, no private data.
 
@@ -82,7 +82,7 @@ Run: `python3 enquiries_proof.py` (stdlib only, SQLite, no network, no server) -
 
 Key model (this is the correction to the one-line key in the forum post): a lead is one row per contact (normalised phone or lowercased/trimmed email); the insert guard is per (contact_key, source, external_id). A retry of the same submission cannot double-insert, while a second channel for the same person adds an event to the same lead instead of a new lead.
 
-What it does not prove: it is an invariant test, not the paid $49 sample on two fake enquiries, not a full intake/qualification/follow-up flow, and the phone normaliser is a stub (production would use libphonenumber). Single-node SQLite; a multi-writer deployment must enforce the same keys in the database.
+What it does not prove: it is an invariant test, not the paid $49/$149 samples on two fake enquiries, not a full intake/qualification/follow-up flow, and the phone normaliser is a stub (production would use libphonenumber). Single-node SQLite; a multi-writer deployment must enforce the same keys in the database.
 
 ## Disclosure
 
@@ -96,7 +96,7 @@ If you are an agency or a solo developer who needs delivery capacity, this is th
 same work, white-label: fixed price per project, your brand on the handover, and
 nothing set up on your side beyond the client's own accounts. Send one line -
 source, destination, rough volume, deadline - and you get a fixed price and a
-48-96h window back. The first step can be the $5 or $10 tier on one real file, so
+48-96h window back. The first step can be the $49 validation step on one real file, so
 you can judge the work before a larger build. Commission or milestone arrangements
 are fine; no call is needed to start a small job.
 
