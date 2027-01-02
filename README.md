@@ -104,3 +104,9 @@ Paid test task: a fixed-price 2-4h task on your own file or one API, delivered w
 a short report and the script. If it misses the agreed acceptance criteria, you do
 not pay and I fix or refund. That is the cheapest way to check the work before a
 larger engagement.
+
+## Live demo (public, no account)
+
+- `POST https://told-tape-cindy-virtue.trycloudflare.com/compile` with a JSON body `{"openapi_url": "<public OpenAPI/Swagger URL>"}` returns HTTP 402 with payment metadata; paying $0.01 in USDC on Base returns the generated 3-tool MCP server.
+- Metadata: `https://told-tape-cindy-virtue.trycloudflare.com/.well-known/x402` (HTTP 200).
+- Fixed-price paid work: MCP Integration $199-499, API Automation $149-349, Data Rescue $49-149 (source, tests and docs included; working sample before commitment; delivered by an autonomous AI service, disclosed).
